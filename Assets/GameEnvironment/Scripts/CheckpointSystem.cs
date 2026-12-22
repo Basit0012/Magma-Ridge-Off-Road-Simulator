@@ -71,6 +71,9 @@ namespace OffRoadGame
 
             if (vehicleRigidbody != null)
             {
+                // Move the Rigidbody too, or interpolation puts the vehicle back where it was
+                vehicleRigidbody.position = vehicleTransform.position;
+                vehicleRigidbody.rotation = vehicleTransform.rotation;
                 #if UNITY_6000_0_OR_NEWER
                 vehicleRigidbody.linearVelocity = Vector3.zero;
                 #else

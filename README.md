@@ -2,13 +2,15 @@
 
 A 3D off-road driving game made in Unity 6. You drive a 4x4 around a checkpoint circuit in a volcanic valley and try not to end up in the lava.
 
-![The 4x4 at the start line](Assets/Screenshots/01_Vehicle_Start_Line.png)
+[![Driving through a gate, across the lava and over a ramp](docs/magma-ridge.gif)](docs/magma-ridge-gameplay.mp4)
+
+**[Watch the gameplay video](docs/magma-ridge-gameplay.mp4)** (1 minute, with sound). It shows one full lap, driven by a script that presses the normal game keys.
 
 **Unity 6 (6000.3.10f1) · C# · Universal Render Pipeline · Input System**
 
 ## How it plays
 
-- A short spline-driven intro rolls the vehicle out to the start line, then hands control to you.
+- You start in front of the start arch and head straight into the canyon.
 - Seven checkpoint gates mark the route. The HUD shows your progress, speed and vehicle health.
 - The canyon section has a lava lake. Touching it drains the vehicle's health and triggers a warning.
 - If you roll over or get stuck, press R to go back to your last checkpoint.
@@ -31,7 +33,6 @@ A 3D off-road driving game made in Unity 6. You drive a 4x4 around a checkpoint 
 | Space | Handbrake |
 | R | Return to the last checkpoint |
 | Esc | Pause |
-| Space / Enter | Skip the intro |
 
 ## How it works
 
@@ -40,7 +41,7 @@ All gameplay scripts are in [`Assets/GameEnvironment/Scripts`](Assets/GameEnviro
 | Script | What it does |
 | --- | --- |
 | [`OffRoadVehicleController`](Assets/GameEnvironment/Scripts/OffRoadVehicleController.cs) | Four-wheel drive using a Rigidbody and four WheelColliders, with a lowered center of mass so the vehicle is harder to roll |
-| [`VehicleIntroController`](Assets/GameEnvironment/Scripts/VehicleIntroController.cs), [`SplineRoute`](Assets/GameEnvironment/Scripts/SplineRoute.cs) | Moves the vehicle along a spline and uses raycasts to keep it aligned with the ground |
+| [`VehicleIntroController`](Assets/GameEnvironment/Scripts/VehicleIntroController.cs), [`SplineRoute`](Assets/GameEnvironment/Scripts/SplineRoute.cs) | An optional intro drive along a spline, using raycasts to keep the vehicle on the ground. It is switched off in the current scene |
 | [`CheckpointSystem`](Assets/GameEnvironment/Scripts/CheckpointSystem.cs) | Tracks progress around the circuit and handles recovery |
 | [`LavaHazard`](Assets/GameEnvironment/Scripts/LavaHazard.cs) | Raises damage and warning events that the UI listens to |
 | [`UIManager`](Assets/GameEnvironment/Scripts/UIManager.cs) | Speed, health, checkpoint banner, lava warning and pause menu |

@@ -50,9 +50,7 @@ namespace OffRoadGame
 
         private bool IsVehicle(Collider col)
         {
-            return col.GetComponentInParent<OffRoadVehicleController>() != null ||
-                   col.CompareTag("Player") ||
-                   col.GetComponentInParent<Rigidbody>() != null;
+            return col.GetComponentInParent<OffRoadVehicleController>() != null;
         }
 
         private void SpawnLavaContactVFX(Vector3 pos)

@@ -8,9 +8,7 @@ namespace OffRoadGame
 
         private void OnTriggerEnter(Collider other)
         {
-            if (other.GetComponentInParent<OffRoadVehicleController>() != null ||
-                other.CompareTag("Player") ||
-                other.GetComponentInParent<Rigidbody>() != null)
+            if (other.GetComponentInParent<OffRoadVehicleController>() != null)
             {
                 if (CheckpointSystem.Instance != null)
                 {

@@ -105,6 +105,8 @@ namespace OffRoadGame
         {
             transform.position += Vector3.up * 2f;
             transform.rotation = Quaternion.Euler(0f, transform.eulerAngles.y, 0f);
+            rb.position = transform.position;
+            rb.rotation = transform.rotation;
             #if UNITY_6000_0_OR_NEWER
             rb.linearVelocity = Vector3.zero;
             #else
