@@ -68,3 +68,12 @@ All gameplay scripts are in [`Assets/GameEnvironment/Scripts`](Assets/GameEnviro
 Designed and built by [Md Abdul Basit](https://github.com/Basit0012) as a university project, with AI coding assistance.
 
 The vehicle, trees, particle effects and some props come from the Unity Asset Store packages Military Combat Vehicle, Tree9, Vefects and Sector Warzone. They belong to their creators.
+
+## More games by me
+
+- [The Endless Hallway](https://github.com/Basit0012/Game/tree/feat/production-vertical-slice): first-person horror with a stalking enemy
+- [Relic Dash](https://github.com/Basit0012/Game-Navmesh): collect relics while avoiding a NavMesh enemy
+
+## Contact
+
+I am open to Unity internships and junior roles, remote or on-site: [LinkedIn](https://www.linkedin.com/in/md-abdul-basit18/) · [Email](mailto:basitworks144@gmail.com)
